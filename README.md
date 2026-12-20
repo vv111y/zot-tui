@@ -31,4 +31,4 @@ Environment:
 
 - Set `ZOTERO_SQLITE` to the path of your `zotero.sqlite` if auto-detection fails.
 
-License: MIT
+License: [MITNC-1.0](LICENSE) (source-available). Earlier revisions distributed under MIT retain their original license; this change does not alter third-party licensing.

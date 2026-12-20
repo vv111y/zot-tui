@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling>=1.18"]
+requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
 [project]
@@ -8,12 +8,12 @@ version = "0.1.0"
 description = "A minimal fzf-powered TUI for browsing Zotero collections and opening PDFs"
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "MIT" }
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 authors = [{ name = "Will", email = "" }]
 keywords = ["zotero", "tui", "fzf", "cli"]
 classifiers = [
   "Programming Language :: Python :: 3",
-  "License :: OSI Approved :: MIT License",
   "Operating System :: OS Independent",
   "Environment :: Console",
   "Topic :: Utilities",
